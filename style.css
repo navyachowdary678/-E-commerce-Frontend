@@ -1,0 +1,113 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial; }
+
+body { background: #f1f3f6; }
+
+header {
+    background: #2874f0;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo { font-size: 28px; font-weight: bold; }
+
+.search-box { display: flex; width: 45%; }
+.search-box input { width: 100%; padding: 10px; border: none; }
+.search-box button { padding: 10px; background: #ffca28; border: none; cursor: pointer; }
+
+.cart {
+    background: #fff;
+    color: #2874f0;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Category Buttons */
+.categories {
+    background: white;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.category-btn {
+    padding: 10px 20px;
+    background: #ffe082;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Product Grid */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.15);
+}
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.product button {
+    padding: 8px 15px;
+    background: #2874f0;
+    border: none;
+    color: white;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* Cart Popup */
+.cart-popup {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 300px;
+    height: 100%;
+    background: white;
+    box-shadow: -3px 0 10px rgba(0,0,0,0.3);
+    padding: 20px;
+    transition: 0.3s ease;
+}
+.cart-popup.open { right: 0; }
+
+.close-btn, .checkout-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.checkout-btn { background: green; color: white; }
+.close-btn { background: red; color: white; }
+
+/* Payment Page */
+.payment-body { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.payment-box {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+}
+.pay-now {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #2874f0;
+    border: none;
+    color: white;
+    cursor: pointer;
+}

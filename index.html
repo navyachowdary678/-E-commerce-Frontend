@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ShopEasy</div>
+
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search for products, brands and more">
+        <button onclick="searchProducts()">Search</button>
+    </div>
+
+    <div class="cart" onclick="toggleCart()">
+        🛒 Cart <span id="cart-count">0</span>
+    </div>
+</header>
+
+<!-- CATEGORY BUTTONS -->
+<section class="categories">
+    <button class="category-btn" onclick="filterCategory('mobile')">📱 Mobiles</button>
+    <button class="category-btn" onclick="filterCategory('laptop')">💻 Laptops</button>
+    <button class="category-btn" onclick="filterCategory('fashion')">👟 Fashion</button>
+    <button class="category-btn" onclick="filterCategory('electronic')">🎮 Electronics</button>
+    <button class="category-btn" onclick="displayProducts(products)">✨ All</button>
+</section>
+
+<h2 class="title">Top Deals For You</h2>
+
+<!-- PRODUCT LIST -->
+<section class="products" id="product-list"></section>
+
+<!-- CART POPUP -->
+<div class="cart-popup" id="cart-popup">
+    <h3>Your Cart</h3>
+    <ul id="cart-items"></ul>
+    <button class="checkout-btn" onclick="checkout()">Proceed To Payment</button>
+    <button class="close-btn" onclick="toggleCart()">Close</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
